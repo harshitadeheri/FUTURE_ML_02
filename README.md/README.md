@@ -11,6 +11,9 @@ This project is an end-to-end Machine Learning system that uses Natural Language
 - Logistic Regression Models
 - Streamlit Web App
 
+## Demo Video
+vdo link : https://youtu.be/cYPsOxOFFd4
+
 ## Tech Stack
 - Python
 - Pandas
